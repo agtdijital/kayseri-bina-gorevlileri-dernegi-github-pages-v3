@@ -1,12 +1,8 @@
-# Kayseri Bina Görevlileri Derneği — GitHub Pages Paketi (v3)
+# Kayseri Bina Görevlileri Derneği (v5)
 
-Modern yuvarlak logo benzeri görseller, düzeltilmiş mobil üst menü, küçültülmüş marka başlığı ve WhatsApp / Ahize iletişim butonlarıyla yenilenmiş tek sayfa statik GitHub Pages paketi.
+Kırmızı arka plan + beyaz kartlar temalı, kare ve kırpılmadan otomatik boyutlanan (`aspect-ratio: 1 / 1`, `object-fit: contain`) görselli, sadeleştirilmiş tek sayfa site paketi.
 
-## Yenilikler (v3)
-- **Yuvarlak Logo Benzeri Görseller**: Esnaf, yönetim kurulu ve başkan mesajı fotoğrafları otomatik boyutlanan (`object-fit: cover`), gradyan halkalı modern dairesel çerçevelere alındı.
-- **Üst Menü Düzeltmesi**: Mobil hamburger menü ikonu açılma/kapanma (`☰` / `×`), dışarı tıklama ve `ESC` ile kapanma desteğiyle yenilendi; marka adı yazısı küçültüldü.
-- **WhatsApp ve Ahize Butonları**: Esnaf ve yönetim kurulu kartlarındaki telefon numaraları doğrudan arama (**Ara** / ahize ikonu) ve **WhatsApp** sohbet butonlarına dönüştürüldü.
-
-## GitHub Pages Yayını
-1. `index.html` ve `404.html` dosyalarını GitHub deponuzun kök dizinine yükleyin.
-2. **Settings > Pages > Deploy from a branch** üzerinden ana dalı seçerek kaydedin.
+## Yenilikler (v5)
+- **Kırmızı & Beyaz Tema**: Arka plan kurumsal kırmızı tonlarında, üst menü ve tüm kart/içerik alanları beyaz olarak güncellendi.
+- **Kare ve Otomatik Boyutlu Görseller**: Esnaf, yönetim kurulu ve başkan mesajı fotoğrafları 1:1 kare çerçeve içinde kırpılmadan (`object-fit: contain`) gösterilir.
+- **Metin ve İletişim Temizliği**: Sayfa altındaki GitHub/Firebase yazıları ve e-posta adresi kaldırıldı.
